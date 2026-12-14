@@ -2,7 +2,7 @@ name: Native ownership
 
 on:
   push:
-    branches: [master, miyako-split-pictures-ownership]
+    branches: [main, miyako-split-pictures-ownership]
     paths:
       - '4D Plugin API/**'
       - '4DPlugin.cpp'
